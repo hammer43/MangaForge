@@ -21,7 +21,7 @@ You will see:
 - Live updates after user actions
 
 ## Why This Matters
-Inspired by real-world platforms like Eligeo, MangaForge closes the field-to-office gap. While we demo a fantasy construction site, the same agentic pattern generalizes to manufacturing, factories, and industrial workflows — helping address labor shortages through gamified, actionable operations.
+Inspired by real-world platforms, that manage construction and manufacturing MangaForge closes the field-to-office gap. While we demo a fantasy construction site, the same agentic pattern generalizes to manufacturing, factories, and industrial workflows — helping address labor shortages through gamified, actionable operations.
 
 ## Key Features
 - **GAN-inspired UI Harness**: Foreman Rita (Generator) proposes A2UI payloads → Site Inspector (Critic) evaluates for interactivity and actionability → refined UI is rendered.
@@ -45,8 +45,7 @@ This project demonstrates true generative UI: the agent doesn’t just suggest �
 (Will be added before submission)
 
 ## Team
-- [Your Name] — Developer
+Ravi Minhas — Developer
 
 ---
 
-**Made with ❤️ for the Generative UI Global Hackathon**
